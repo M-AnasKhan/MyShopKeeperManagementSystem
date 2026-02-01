@@ -1,0 +1,184 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\user\\source\\repos\\MyShopKeeperManagementSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{28559318-EA97-4D20-BB88-98BA91DE0593}|MyShopKeeperManagementSystem\\MyShopKeeperManagementSystem.csproj|c:\\users\\user\\source\\repos\\myshopkeepermanagementsystem\\myshopkeepermanagementsystem\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{28559318-EA97-4D20-BB88-98BA91DE0593}|MyShopKeeperManagementSystem\\MyShopKeeperManagementSystem.csproj|solutionrelative:myshopkeepermanagementsystem\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{28559318-EA97-4D20-BB88-98BA91DE0593}|MyShopKeeperManagementSystem\\MyShopKeeperManagementSystem.csproj|c:\\users\\user\\source\\repos\\myshopkeepermanagementsystem\\myshopkeepermanagementsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{28559318-EA97-4D20-BB88-98BA91DE0593}|MyShopKeeperManagementSystem\\MyShopKeeperManagementSystem.csproj|solutionrelative:myshopkeepermanagementsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{28559318-EA97-4D20-BB88-98BA91DE0593}|MyShopKeeperManagementSystem\\MyShopKeeperManagementSystem.csproj|C:\\Users\\user\\source\\repos\\MyShopKeeperManagementSystem\\myshopkeepermanagementsystem\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{28559318-EA97-4D20-BB88-98BA91DE0593}|MyShopKeeperManagementSystem\\MyShopKeeperManagementSystem.csproj|solutionrelative:myshopkeepermanagementsystem\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{28559318-EA97-4D20-BB88-98BA91DE0593}|MyShopKeeperManagementSystem\\MyShopKeeperManagementSystem.csproj|c:\\users\\user\\source\\repos\\myshopkeepermanagementsystem\\myshopkeepermanagementsystem\\order\\orderrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{28559318-EA97-4D20-BB88-98BA91DE0593}|MyShopKeeperManagementSystem\\MyShopKeeperManagementSystem.csproj|solutionrelative:myshopkeepermanagementsystem\\order\\orderrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{28559318-EA97-4D20-BB88-98BA91DE0593}|MyShopKeeperManagementSystem\\MyShopKeeperManagementSystem.csproj|c:\\users\\user\\source\\repos\\myshopkeepermanagementsystem\\myshopkeepermanagementsystem\\products\\productrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{28559318-EA97-4D20-BB88-98BA91DE0593}|MyShopKeeperManagementSystem\\MyShopKeeperManagementSystem.csproj|solutionrelative:myshopkeepermanagementsystem\\products\\productrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{28559318-EA97-4D20-BB88-98BA91DE0593}|MyShopKeeperManagementSystem\\MyShopKeeperManagementSystem.csproj|c:\\users\\user\\source\\repos\\myshopkeepermanagementsystem\\myshopkeepermanagementsystem\\products\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{28559318-EA97-4D20-BB88-98BA91DE0593}|MyShopKeeperManagementSystem\\MyShopKeeperManagementSystem.csproj|solutionrelative:myshopkeepermanagementsystem\\products\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{28559318-EA97-4D20-BB88-98BA91DE0593}|MyShopKeeperManagementSystem\\MyShopKeeperManagementSystem.csproj|c:\\users\\user\\source\\repos\\myshopkeepermanagementsystem\\myshopkeepermanagementsystem\\order\\orderui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{28559318-EA97-4D20-BB88-98BA91DE0593}|MyShopKeeperManagementSystem\\MyShopKeeperManagementSystem.csproj|solutionrelative:myshopkeepermanagementsystem\\order\\orderui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{28559318-EA97-4D20-BB88-98BA91DE0593}|MyShopKeeperManagementSystem\\MyShopKeeperManagementSystem.csproj|c:\\users\\user\\source\\repos\\myshopkeepermanagementsystem\\myshopkeepermanagementsystem\\customers\\customerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{28559318-EA97-4D20-BB88-98BA91DE0593}|MyShopKeeperManagementSystem\\MyShopKeeperManagementSystem.csproj|solutionrelative:myshopkeepermanagementsystem\\customers\\customerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{28559318-EA97-4D20-BB88-98BA91DE0593}|MyShopKeeperManagementSystem\\MyShopKeeperManagementSystem.csproj|c:\\users\\user\\source\\repos\\myshopkeepermanagementsystem\\myshopkeepermanagementsystem\\order\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{28559318-EA97-4D20-BB88-98BA91DE0593}|MyShopKeeperManagementSystem\\MyShopKeeperManagementSystem.csproj|solutionrelative:myshopkeepermanagementsystem\\order\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainForm.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\MyShopKeeperManagementSystem\\MyShopKeeperManagementSystem\\MainForm.cs",
+              "RelativeDocumentMoniker": "MyShopKeeperManagementSystem\\MainForm.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\MyShopKeeperManagementSystem\\MyShopKeeperManagementSystem\\MainForm.cs",
+              "RelativeToolTip": "MyShopKeeperManagementSystem\\MainForm.cs",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAAAEIAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T04:19:08.764Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\MyShopKeeperManagementSystem\\MyShopKeeperManagementSystem\\MainForm.cs",
+              "RelativeDocumentMoniker": "MyShopKeeperManagementSystem\\MainForm.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\MyShopKeeperManagementSystem\\MyShopKeeperManagementSystem\\MainForm.cs [Design]",
+              "RelativeToolTip": "MyShopKeeperManagementSystem\\MainForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T04:19:47.891Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\MyShopKeeperManagementSystem\\MyShopKeeperManagementSystem\\Program.cs",
+              "RelativeDocumentMoniker": "MyShopKeeperManagementSystem\\Program.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\MyShopKeeperManagementSystem\\MyShopKeeperManagementSystem\\Program.cs",
+              "RelativeToolTip": "MyShopKeeperManagementSystem\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T04:07:25.267Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CustomerService.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\MyShopKeeperManagementSystem\\MyShopKeeperManagementSystem\\Customers\\CustomerService.cs",
+              "RelativeDocumentMoniker": "MyShopKeeperManagementSystem\\Customers\\CustomerService.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\MyShopKeeperManagementSystem\\MyShopKeeperManagementSystem\\Customers\\CustomerService.cs",
+              "RelativeToolTip": "MyShopKeeperManagementSystem\\Customers\\CustomerService.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAAAC4AAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T03:01:52.671Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ProductService.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\MyShopKeeperManagementSystem\\MyShopKeeperManagementSystem\\Products\\ProductService.cs",
+              "RelativeDocumentMoniker": "MyShopKeeperManagementSystem\\Products\\ProductService.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\MyShopKeeperManagementSystem\\MyShopKeeperManagementSystem\\Products\\ProductService.cs",
+              "RelativeToolTip": "MyShopKeeperManagementSystem\\Products\\ProductService.cs",
+              "ViewState": "AgIAADcAAAAAAAAAAAAuwEQAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T02:58:12.157Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ProductRepo.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\MyShopKeeperManagementSystem\\MyShopKeeperManagementSystem\\Products\\ProductRepo.cs",
+              "RelativeDocumentMoniker": "MyShopKeeperManagementSystem\\Products\\ProductRepo.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\MyShopKeeperManagementSystem\\MyShopKeeperManagementSystem\\Products\\ProductRepo.cs",
+              "RelativeToolTip": "MyShopKeeperManagementSystem\\Products\\ProductRepo.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAYwAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T02:57:17.549Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "OrderUI.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\MyShopKeeperManagementSystem\\MyShopKeeperManagementSystem\\Order\\OrderUI.cs",
+              "RelativeDocumentMoniker": "MyShopKeeperManagementSystem\\Order\\OrderUI.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\MyShopKeeperManagementSystem\\MyShopKeeperManagementSystem\\Order\\OrderUI.cs",
+              "RelativeToolTip": "MyShopKeeperManagementSystem\\Order\\OrderUI.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T02:52:47.892Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "OrderRepo.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\MyShopKeeperManagementSystem\\MyShopKeeperManagementSystem\\Order\\OrderRepo.cs",
+              "RelativeDocumentMoniker": "MyShopKeeperManagementSystem\\Order\\OrderRepo.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\MyShopKeeperManagementSystem\\MyShopKeeperManagementSystem\\Order\\OrderRepo.cs",
+              "RelativeToolTip": "MyShopKeeperManagementSystem\\Order\\OrderRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T02:52:40.563Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "OrderItem.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\MyShopKeeperManagementSystem\\MyShopKeeperManagementSystem\\Order\\OrderItem.cs",
+              "RelativeDocumentMoniker": "MyShopKeeperManagementSystem\\Order\\OrderItem.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\MyShopKeeperManagementSystem\\MyShopKeeperManagementSystem\\Order\\OrderItem.cs",
+              "RelativeToolTip": "MyShopKeeperManagementSystem\\Order\\OrderItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T02:52:15.53Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 344,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 162,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

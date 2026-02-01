@@ -1,0 +1,4 @@
+customer,1,Anas,03166090957,19,lahore
+item,Mouse,4000,5000,500,2
+customer,2,Anas,03000000000,19,Lahore
+item,Laptop,100000,150000,5000,2
